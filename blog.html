@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autonomous Fleet Infrastructure Blog | Joule Labs</title>
+<meta name="description" content="Technical articles, infrastructure guides and industry analysis on autonomous fleet charging, robotaxi depot design, robotic EV charging, and EV fleet infrastructure.">
+<meta name="keywords" content="autonomous fleet infrastructure blog, robotaxi charging, robotic EV charging, EV fleet charging depots, autonomous mobility infrastructure">
+<link rel="canonical" href="https://www.joulelabs.com/blog.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.joulelabs.com/blog.html">
+<meta property="og:title" content="Autonomous Fleet Infrastructure Blog | Joule Labs">
+<meta property="og:description" content="Technical articles and industry analysis on autonomous fleet charging, robotaxi depot design, and EV fleet infrastructure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo">Joule <span>Labs</span></a>
+  <ul class="nav-links">
+    <li><a href="platform.html">Platform</a></li>
+    <li><a href="architecture.html">Architecture</a></li>
+    <li><a href="darksite.html">Dark Site</a></li>
+    <li class="nav-dropdown">
+      <a href="#">Infrastructure</a>
+      <div class="nav-dropdown-menu">
+        <a href="robotaxi-charging-infrastructure.html">Robotaxi Charging Infrastructure</a>
+        <a href="autonomous-fleet-infrastructure.html">Autonomous Fleet Infrastructure</a>
+        <a href="fleet-charging-depots.html">Fleet Charging Depots</a>
+      </div>
+    </li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+    <li><a href="contact.html" class="nav-cta">Request Consultation</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="closeMobile()">Home</a>
+  <a href="platform.html" onclick="closeMobile()">Platform</a>
+  <a href="architecture.html" onclick="closeMobile()">Architecture</a>
+  <a href="darksite.html" onclick="closeMobile()">Dark Site</a>
+  <div class="mobile-divider"></div>
+  <a href="robotaxi-charging-infrastructure.html" onclick="closeMobile()">Robotaxi Charging</a>
+  <a href="autonomous-fleet-infrastructure.html" onclick="closeMobile()">Autonomous Fleet Infra</a>
+  <a href="fleet-charging-depots.html" onclick="closeMobile()">Fleet Charging Depots</a>
+  <div class="mobile-divider"></div>
+  <a href="blog.html" onclick="closeMobile()">Blog</a>
+  <a href="company.html" onclick="closeMobile()">Company</a>
+  <a href="contact.html" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="wrap">
+    <div class="page-hero-inner">
+      <span class="tag reveal">Resources</span>
+      <h1 class="reveal r1">Autonomous Mobility Infrastructure Insights</h1>
+      <p class="body-lg reveal r2">Technical articles, infrastructure guides, and industry analysis on autonomous fleet charging, robotaxi depot design, robotic EV charging, and EV fleet infrastructure.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG ARTICLES -->
+<section>
+  <div class="wrap">
+    <div class="section-stack">
+      <!-- Filter row -->
+      <div class="blog-filter-row reveal">
+        <button class="blog-filter-btn active" onclick="filterBlog('all', this)">All Articles</button>
+        <button class="blog-filter-btn" onclick="filterBlog('robotaxi', this)">Robotaxi</button>
+        <button class="blog-filter-btn" onclick="filterBlog('fleet-infra', this)">Fleet Infrastructure</button>
+        <button class="blog-filter-btn" onclick="filterBlog('fleet-depots', this)">Fleet Depots</button>
+        <button class="blog-filter-btn" onclick="filterBlog('robotic', this)">Robotic EV Charging</button>
+        <button class="blog-filter-btn" onclick="filterBlog('energy', this)">Energy</button>
+      </div>
+
+      <div class="blog-grid reveal r2" id="blogGrid">
+
+        <a href="blog/how-robotaxi-fleets-charge.html" class="blog-card" data-cluster="robotaxi">
+          <div class="blog-card-img" style="background-image:url('images/blog/robotaxi-fleet-charging.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Robotaxi</div>
+          <div class="blog-card-title">How Robotaxi Fleets Charge</div>
+          <div class="blog-card-keyword">Charging the vehicles that drive themselves</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+        <a href="blog/robotaxi-charging-infrastructure.html" class="blog-card" data-cluster="robotaxi">
+          <div class="blog-card-img" style="background-image:url('images/blog/robotaxi-charging-infrastructure.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Robotaxi</div>
+          <div class="blog-card-title">Robotaxi Charging Infrastructure</div>
+          <div class="blog-card-keyword">The infrastructure powering autonomous mobility</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+        <a href="blog/robotic-ev-charging-systems.html" class="blog-card" data-cluster="robotic">
+          <div class="blog-card-img" style="background-image:url('images/blog/robotic-ev-charging-system.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Robotic EV Charging</div>
+          <div class="blog-card-title">Robotic EV Charging Systems</div>
+          <div class="blog-card-keyword">How automation is transforming EV charging at fleet scale</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+        <a href="blog/autonomous-fleet-infrastructure.html" class="blog-card" data-cluster="fleet-infra">
+          <div class="blog-card-img" style="background-image:url('images/blog/autonomous-fleet-infrastructure.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Fleet Infrastructure</div>
+          <div class="blog-card-title">Autonomous Fleet Infrastructure</div>
+          <div class="blog-card-keyword">Building the infrastructure for autonomous mobility</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+        <a href="blog/fleet-charging-depots.html" class="blog-card" data-cluster="fleet-depots">
+          <div class="blog-card-img" style="background-image:url('images/blog/ev-fleet-charging-depot.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Fleet Depots</div>
+          <div class="blog-card-title">EV Fleet Charging Depots</div>
+          <div class="blog-card-keyword">Infrastructure for high-throughput electric vehicle fleet operations</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+        <a href="blog/infrastructure-for-autonomous-mobility.html" class="blog-card" data-cluster="fleet-infra">
+          <div class="blog-card-img" style="background-image:url('images/blog/autonomous-fleet-infrastructure.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Fleet Infrastructure</div>
+          <div class="blog-card-title">Infrastructure for Autonomous Mobility</div>
+          <div class="blog-card-keyword">The physical and digital systems that make autonomous fleets possible</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+        <a href="blog/future-of-robotaxi-infrastructure.html" class="blog-card" data-cluster="robotaxi">
+          <div class="blog-card-img" style="background-image:url('images/blog/autonomous-mobility-infrastructure.png')"></div>
+          <div class="blog-card-body">
+          <div class="blog-cluster-badge">Robotaxi</div>
+          <div class="blog-card-title">The Future of Robotaxi Infrastructure</div>
+          <div class="blog-card-keyword">How infrastructure supporting autonomous fleets will evolve</div>
+          <div class="blog-card-cta">Read Article <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></div>
+                  </div>
+        </a>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="cta">
+  <div class="wrap">
+    <div class="cta-card reveal">
+      <span class="tag">Deploy Infrastructure</span>
+      <h2>Ready to build autonomous fleet charging infrastructure?</h2>
+      <div class="btn-row">
+        <a href="mailto:hello@joulelabs.com" class="btn-primary">Talk to Joule Labs <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="platform.html" class="btn-secondary">Explore the Platform →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="footer-logo">Joule Labs</div><div class="footer-loc">San Jose, California</div></div>
+      <div class="footer-cols">
+        <div class="footer-col"><div class="footer-col-label">Platform</div><a href="platform.html">AURA™</a><a href="platform.html">JouleOS™</a><a href="darksite.html">Dark Site Infrastructure™</a><a href="architecture.html">Architecture</a></div>
+        <div class="footer-col"><div class="footer-col-label">Infrastructure</div><a href="robotaxi-charging-infrastructure.html">Robotaxi Charging</a><a href="autonomous-fleet-infrastructure.html">Autonomous Fleet Infra</a><a href="fleet-charging-depots.html">Fleet Charging Depots</a></div>
+        <div class="footer-col"><div class="footer-col-label">Resources</div><a href="blog.html">Blog</a><a href="index.html#metrics">Performance</a></div>
+        <div class="footer-col"><div class="footer-col-label">Company</div><a href="company.html">About</a><a href="contact.html">Contact</a><a href="mailto:hello@joulelabs.com">hello@joulelabs.com</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 Joule Labs, Inc. All rights reserved.</span>
+      <div class="footer-marks"><span>AURA™</span><span>JouleOS™</span><span>Zero Touch™</span><span>Dark Site Infrastructure™</span></div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+function filterBlog(cluster, btn) {
+  document.querySelectorAll('.blog-filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.blog-card').forEach(card => {
+    if (cluster === 'all' || card.dataset.cluster === cluster) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+</script>
+</body>
+</html>

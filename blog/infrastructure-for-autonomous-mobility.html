@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infrastructure for Autonomous Mobility | Joule Labs</title>
+<link rel="canonical" href="https://www.joulelabs.com/blog/infrastructure-for-autonomous-mobility">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Infrastructure for Autonomous Mobility | Joule Labs">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">Joule <span>Labs</span></a>
+  <ul class="nav-links">
+    <li><a href="../platform.html">Platform</a></li>
+    <li><a href="../architecture.html">Architecture</a></li>
+    <li><a href="../darksite.html">Dark Site</a></li>
+    <li class="nav-dropdown"><a href="#">Infrastructure</a>
+      <div class="nav-dropdown-menu">
+        <a href="../robotaxi-charging-infrastructure.html">Robotaxi Charging Infrastructure</a>
+        <a href="../autonomous-fleet-infrastructure.html">Autonomous Fleet Infrastructure</a>
+        <a href="../fleet-charging-depots.html">Fleet Charging Depots</a>
+      </div>
+    </li>
+    <li><a href="../blog.html" class="active">Blog</a></li>
+    <li><a href="../contact.html" class="nav-cta">Request Consultation</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="../index.html" onclick="closeMobile()">Home</a>
+  <a href="../platform.html" onclick="closeMobile()">Platform</a>
+  <a href="../architecture.html" onclick="closeMobile()">Architecture</a>
+  <a href="../darksite.html" onclick="closeMobile()">Dark Site</a>
+  <div class="mobile-divider"></div>
+  <a href="../robotaxi-charging-infrastructure.html" onclick="closeMobile()">Robotaxi Charging</a>
+  <a href="../autonomous-fleet-infrastructure.html" onclick="closeMobile()">Autonomous Fleet Infra</a>
+  <a href="../fleet-charging-depots.html" onclick="closeMobile()">Fleet Charging Depots</a>
+  <div class="mobile-divider"></div>
+  <a href="../blog.html" onclick="closeMobile()">Blog</a>
+  <a href="../company.html" onclick="closeMobile()">Company</a>
+  <a href="../contact.html" onclick="closeMobile()">Contact</a>
+</div>
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span>&#8250;</span>
+      <a href="../blog.html">Blog</a><span>&#8250;</span>
+      <span>Infrastructure for Autonomous Mobility</span>
+    </nav>
+    <div class="pillar-layout">
+      <div class="pillar-body">
+        <span class="tag">Fleet Infrastructure</span>
+        <h1>Infrastructure for Autonomous Mobility</h1>
+        <p class="body-lg" style="color:var(--text-secondary);">The Physical and Digital Systems That Make Autonomous Fleets Possible</p>
+        <div class="pdf-download-bar">
+  <div class="pdf-download-bar-text">
+    <div class="pdf-download-bar-icon"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg></div>
+    <div>
+      <div class="pdf-download-bar-label">Download PDF</div>
+      <div class="pdf-download-bar-sub">Infrastructure for Autonomous Mobility</div>
+    </div>
+  </div>
+  <a href="../pdfs/infrastructure-for-autonomous-mobility.pdf" class="btn-download" download><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v8M5 7l3 3 3-3M3 13h10"/></svg> Download PDF</a>
+</div>
+
+        <p>The transition to autonomous mobility is often discussed in terms of vehicle technology &#8212; the sensors, software, and AI systems that allow vehicles to navigate independently. But vehicle technology alone cannot deliver autonomous mobility at scale.</p>
+        <p>Behind every successful autonomous fleet deployment is a layer of physical and digital infrastructure that enables vehicles to operate, charge, maintain readiness, and return to service continuously. This infrastructure is as essential to autonomous mobility as the vehicles themselves.</p>
+        <h2>What Infrastructure Does Autonomous Mobility Require?</h2>
+        <p>Autonomous mobility infrastructure can be broadly categorised into four areas: charging infrastructure, depot and service infrastructure, energy infrastructure, and orchestration software. Each category addresses a specific operational requirement. Together, they form the complete system needed to support autonomous fleet operations.</p>
+        <h2>Charging Infrastructure</h2>
+        <p>Electric autonomous vehicles must charge regularly. Unlike conventional vehicles, autonomous fleets cannot rely on human drivers to handle charging. This creates a fundamental requirement for automated charging infrastructure &#8212; including robotic charging systems, charging depot facilities designed for high-volume autonomous vehicle operations, and distributed charging nodes positioned strategically across a city's service area.</p>
+        <p>Robotic charging systems such as AURA&#8482; by Joule Labs enable electric vehicles to charge without any human involvement. This capability is essential for robotaxi fleets, autonomous delivery vehicles, and any fleet requiring continuous operation.</p>
+        <h2>Depot and Service Infrastructure</h2>
+        <p>Fleet depots are the operational centres of autonomous mobility networks. For autonomous fleets, depot infrastructure must be designed to accommodate vehicle operations without human assistance at every step. Vehicles must be able to enter the depot, locate a charging position, connect autonomously, undergo servicing processes, and depart without manual intervention.</p>
+        <p>This vision is captured in the concept of Dark Site Infrastructure&#8482; developed by Joule Labs &#8212; depot facilities designed to operate with minimal or zero human presence, running on robotics and automation throughout.</p>
+        <h2>Energy Infrastructure</h2>
+        <p>Autonomous fleet depots are significant electricity consumers. A depot charging hundreds of vehicles daily may require several megawatts of electrical capacity. The energy infrastructure supporting autonomous mobility includes high-capacity grid connections at depot facilities, battery energy storage systems to manage peak charging demand, smart energy management platforms that optimise charging schedules, and in some cases on-site renewable energy generation.</p>
+        <p>Energy infrastructure planning is often the longest-lead-time element of fleet depot development, requiring coordination with utilities and local authorities months or years before vehicles arrive.</p>
+        <h2>Orchestration Software</h2>
+        <p>Physical infrastructure alone cannot operate autonomously. Orchestration software is the digital brain that coordinates all infrastructure components and connects them to fleet operations. Fleet infrastructure orchestration platforms such as JouleOS&#8482; provide real-time monitoring, automated scheduling of charging events, integration with fleet dispatch systems, and operational analytics for infrastructure performance and utilisation.</p>
+        <p>Without orchestration software, a depot full of robotic chargers and automated systems would still require significant human oversight to operate effectively. Orchestration software is what closes the loop and makes genuinely dark-site operations possible.</p>
+        <h2>Why Infrastructure Investment Matters Now</h2>
+        <p>Autonomous fleet deployments are accelerating. Robotaxi services are expanding, autonomous logistics pilots are scaling to commercial operations, and transit agencies are beginning to explore autonomous vehicle programmes. Each of these deployments requires infrastructure &#8212; and unlike vehicle technology which evolves rapidly, physical infrastructure takes time to plan, permit, construct, and commission.</p>
+        <h2>The Infrastructure Layer Is the Moat</h2>
+        <p>In the autonomous mobility market, vehicle technology is rapidly commoditising. The sustainable competitive advantage lies not in the vehicles but in the infrastructure layer that supports them. Companies that own and operate fleet infrastructure &#8212; charging depots, robotic charging systems, orchestration software &#8212; are positioned to become essential partners for every autonomous fleet operator, regardless of which vehicle platform they use.</p>
+        <p>Joule Labs is building precisely this infrastructure layer: AURA&#8482; for robotic charging, JouleOS&#8482; for orchestration, and Dark Site Infrastructure&#8482; for fully autonomous depot operations.</p>
+        <div class="pillar-related-block">
+          <div class="pillar-related-label">Related Reading</div>
+          <a href="../blog/autonomous-fleet-infrastructure.html" class="pillar-related-link">Autonomous Fleet Infrastructure &#8594;</a><a href="../darksite.html" class="pillar-related-link">Dark Site Infrastructure&#8482; &#8594;</a><a href="../blog.html" class="pillar-related-link">More Blog Articles &#8594;</a>
+        </div>
+      </div>
+      <aside class="pillar-sidebar">
+  <div class="sidebar-card">
+    <div class="sidebar-card-title">Explore the Platform</div>
+    <a href="../platform.html" class="sidebar-link">AURA&#8482; Robotic Charging</a>
+    <a href="../platform.html#jouleos" class="sidebar-link">JouleOS&#8482; Orchestration</a>
+    <a href="../architecture.html" class="sidebar-link">Six-Layer Architecture</a>
+    <a href="../darksite.html" class="sidebar-link">Dark Site Infrastructure&#8482;</a>
+  </div>
+  <div class="sidebar-card">
+    <div class="sidebar-card-title">Related Articles</div>
+          <a href="../blog/autonomous-fleet-infrastructure.html" class="sidebar-link">Autonomous Fleet Infrastructure</a>
+          <a href="../blog/robotaxi-charging-infrastructure.html" class="sidebar-link">Robotaxi Charging Infrastructure</a>
+          <a href="../blog/fleet-charging-depots.html" class="sidebar-link">EV Fleet Charging Depots</a>
+  </div>
+  <a href="../contact.html" class="btn-primary" style="display:block;text-align:center;margin-top:8px;">Request Consultation</a>
+</aside>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="footer-logo">Joule Labs</div><div class="footer-loc">San Jose, California</div></div>
+      <div class="footer-cols">
+        <div class="footer-col"><div class="footer-col-label">Platform</div><a href="../platform.html">AURA&#8482;</a><a href="../platform.html">JouleOS&#8482;</a><a href="../darksite.html">Dark Site Infrastructure&#8482;</a><a href="../architecture.html">Architecture</a></div>
+        <div class="footer-col"><div class="footer-col-label">Infrastructure</div><a href="../robotaxi-charging-infrastructure.html">Robotaxi Charging</a><a href="../autonomous-fleet-infrastructure.html">Autonomous Fleet Infra</a><a href="../fleet-charging-depots.html">Fleet Charging Depots</a></div>
+        <div class="footer-col"><div class="footer-col-label">Resources</div><a href="../blog.html">Blog</a><a href="../index.html#metrics">Performance</a></div>
+        <div class="footer-col"><div class="footer-col-label">Company</div><a href="../company.html">About</a><a href="../contact.html">Contact</a><a href="mailto:hello@joulelabs.com">hello@joulelabs.com</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 Joule Labs, Inc. All rights reserved.</span>
+      <div class="footer-marks"><span>AURA&#8482;</span><span>JouleOS&#8482;</span><span>Zero Touch&#8482;</span><span>Dark Site Infrastructure&#8482;</span></div>
+    </div>
+  </div>
+</footer>
+<script src="../main.js"></script>
+</body>
+</html>
